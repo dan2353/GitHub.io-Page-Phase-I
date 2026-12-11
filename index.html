@@ -1,72 +1,525 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dan Kalenga | Home</title>
+
+  <meta name="description"
+        content="Dan Kalenga's portfolio featuring Information Systems projects, internship experience, and professional development.">
+
+  <title>Dan Kalenga | Portfolio</title>
+
   <link
     href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
     rel="stylesheet"
   >
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #f4f5f7;
+      color: #212529;
+    }
+
+    .navbar a {
+      text-decoration: none;
+    }
+
+    .page-header {
+      padding-top: 55px;
+      padding-bottom: 35px;
+    }
+
+    .section-title {
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+
+    .portfolio-card {
+      background-color: #ffffff;
+      border: 1px solid #dee2e6;
+      border-radius: 10px;
+      padding: 25px;
+      height: 100%;
+      box-shadow: 0 2px 7px rgba(0, 0, 0, 0.04);
+    }
+
+    .portfolio-card h3 {
+      font-size: 1.25rem;
+      font-weight: 650;
+    }
+
+    .project-meta {
+      color: #6c757d;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .portfolio-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-featured {
+      margin-bottom: 25px;
+    }
+
+    .status {
+      display: inline-block;
+      background-color: #fff3cd;
+      color: #664d03;
+      border-radius: 5px;
+      padding: 5px 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 15px;
+    }
+
+    .skill {
+      background-color: #e9ecef;
+      color: #343a40;
+      padding: 6px 11px;
+      border-radius: 5px;
+      font-size: 0.85rem;
+    }
+
+    .portfolio-section {
+      margin-bottom: 55px;
+    }
+
+    .portfolio-footer {
+      margin-top: 40px;
+    }
+  </style>
 </head>
-<body class="bg-light">
-  <nav class="navbar navbar-dark bg-dark py-3" aria-label="Main navigation">
-    <div class="container gap-2">
-      <a class="navbar-brand" href="index.html">Dan Kalenga</a>
-      <div class="d-flex flex-wrap gap-3">
-        <a class="text-white" href="index.html" aria-current="page">Home</a>
-        <a class="text-white" href="resume.html">Résumé</a>
-        <a class="text-white" href="portfolio.html">Portfolio</a>
-        <a class="text-white" href="portfolio.html#certifications">Certifications</a>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark py-3"
+       aria-label="Main navigation">
+
+    <div class="container">
+
+      <a class="navbar-brand fw-bold" href="index.html">
+        Dan Kalenga
+      </a>
+
+      <button class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mainNavigation"
+              aria-controls="mainNavigation"
+              aria-expanded="false"
+              aria-label="Toggle navigation">
+
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavigation">
+
+        <div class="navbar-nav ms-auto gap-md-3">
+
+          <a class="nav-link" href="index.html">Home</a>
+
+          <a class="nav-link" href="resume.html">Résumé</a>
+
+          <a class="nav-link active"
+             href="portfolio.html"
+             aria-current="page">
+            Portfolio
+          </a>
+
+          <a class="nav-link" href="#projects">Projects</a>
+
+          <a class="nav-link" href="#experience">Experience</a>
+
+          <a class="nav-link" href="#certifications">Certifications</a>
+
+          <a class="nav-link"
+             href="https://www.linkedin.com/in/dan-kalenga-406609339/"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn
+          </a>
+
+        </div>
       </div>
     </div>
   </nav>
 
-  <main class="container text-center py-5">
-    <div class="mx-auto" style="max-width: 700px">
-      <h1 class="display-4 fw-bold">Dan Kalenga</h1>
-      <p class="lead mb-1">Information Systems Student at Seattle Pacific University</p>
-      <p class="mb-1">Minor in Data Analytics</p>
-      <p class="text-secondary">Expected graduation: June 2027</p>
 
-      <p class="my-4">
-        I’m interested in data analytics and business technology. I enjoy
-        working with data, building dashboards, and using tools like Excel,
-        SQL, Python, R, Power BI, and Tableau. 
-        My portfolio includes my senior capstone, data projects, my certification, and my
-        outreach experience with 99Bridges.
-      </p>
+  <!-- Page Introduction -->
+  <header class="container page-header">
 
-      <div class="d-flex flex-wrap justify-content-center gap-2">
-        <a href="portfolio.html" class="btn btn-dark">View Portfolio</a>
-        <a href="resume.html" class="btn btn-outline-dark">View Résumé</a>
-        <a
-          href="portfolio.html#certifications"
-          class="btn btn-outline-dark"
-        >Certifications</a>
-        <a
-          href="https://www.linkedin.com/in/dan-kalenga-406609339/"
-          class="btn btn-outline-primary"
-        >LinkedIn</a>
-        <a
-          href="https://github.com/dan2353/GitHub.io-Page-Phase-I"
-          class="btn btn-outline-dark"
-        >GitHub</a>
-        <section id="certifications">
-    <h2>Certifications</h2>
+    <h1 class="display-5 fw-bold">
+      Dan Kalenga
+    </h1>
 
-    <div class="project-card">
-        <h3>AWS Certified Solutions Architect – Associate</h3>
-        <p class="tech">AWS · SAA-C03 · In Progress</p>
-        <p>
-            Preparing for the AWS Solutions Architect Associate
-            certification, with a focus on cloud architecture,
-            AWS services, security, reliability, and cost optimization.
+    <p class="lead mb-1">
+      Information Systems Student at Seattle Pacific University
+    </p>
+
+    <p class="text-secondary">
+      Minor in Data Analytics | Expected Graduation: June 2027
+    </p>
+
+    <p class="mt-4" style="max-width: 850px;">
+      I am an Information Systems student interested in data analytics,
+      database development, business technology, and cloud computing.
+      Through my coursework, projects, and internship experience, I have
+      worked with tools such as SQL, Python, Excel, Tableau, and PostgreSQL.
+      I am continuing to develop my technical skills and learn how technology
+      can help businesses organize information and solve problems.
+    </p>
+
+  </header>
+
+
+  <main class="container">
+
+
+    <!-- Projects -->
+    <section id="projects" class="portfolio-section">
+
+      <h2 class="section-title">
+        Projects
+      </h2>
+
+
+      <!-- Deadlock Capstone -->
+      <article class="portfolio-card project-featured">
+
+        <h3>Deadlock Build Calculator</h3>
+
+        <p class="project-meta">
+          Senior Software Engineering Capstone · Team Project · In Progress
         </p>
-    </div>
-</section>
+
+        <span class="status">In Progress</span>
+
+        <p>
+          In Deadlock, players buy items to change how their hero performs.
+          Comparing builds can be difficult because changing one item can
+          affect several stats at once.
+        </p>
+
+        <p>
+          My team is building a calculator that lets players choose a hero,
+          add or remove items, and see how those choices change the hero's
+          stats. For example, a player can compare a damage-focused build
+          with a defensive build before trying either one in the game.
+        </p>
+
+        <p>
+          The project uses TypeScript and Next.js to support the application
+          and its stat calculations. My work includes contributing to the
+          hero and item data, stat calculation logic, and the project's
+          technical development.
+        </p>
+
+        <div class="skills-list">
+          <span class="skill">TypeScript</span>
+          <span class="skill">Next.js</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">GitHub</span>
+          <span class="skill">Software Engineering</span>
+        </div>
+
+        <!-- Add a screenshot of your actual project here when available -->
+
+      </article>
+
+
+      <!-- Hotel Booking System -->
+      <div class="row g-4">
+
+        <div class="col-md-6">
+
+          <article class="portfolio-card">
+
+            <h3>Hotel Booking &amp; Billing System</h3>
+
+            <p class="project-meta">
+              Python · PostgreSQL · SQL · In Progress
+            </p>
+
+            <span class="status">In Progress</span>
+
+            <p>
+              I built a Python application that checks room capacity,
+              calculates booking charges, and prints itemized receipts.
+              I also designed a PostgreSQL database and SQL report for
+              daily bookings, guest counts, and revenue.
+            </p>
+
+            <div class="skills-list">
+              <span class="skill">Python</span>
+              <span class="skill">PostgreSQL</span>
+              <span class="skill">SQL</span>
+              <span class="skill">Database Design</span>
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <!-- Airbnb Analysis -->
+        <div class="col-md-6">
+
+          <article class="portfolio-card">
+
+            <h3>NYC Airbnb Market Analysis</h3>
+
+            <p class="project-meta">
+              Excel · Tableau · In Progress
+            </p>
+
+            <span class="status">In Progress</span>
+
+            <p>
+              I built an interactive dashboard using 2019 Airbnb data
+              to compare nightly prices and availability by borough
+              and room type. I also mapped listings across New York
+              City's five boroughs to show where they were concentrated.
+            </p>
+
+            <div class="skills-list">
+              <span class="skill">Excel</span>
+              <span class="skill">Tableau</span>
+              <span class="skill">Data Analysis</span>
+              <span class="skill">Data Visualization</span>
+            </div>
+
+          </article>
+
+        </div>
+
       </div>
-    </div>
+
+    </section>
+
+
+
+    <!-- Experience -->
+    <section id="experience" class="portfolio-section">
+
+      <h2 class="section-title">
+        Experience
+      </h2>
+
+      <article class="portfolio-card">
+
+        <h3>
+          Business Outreach Ambassador | 99Bridges Inc.
+        </h3>
+
+        <p class="project-meta">
+          Internship · July 6 – August 28, 2026
+        </p>
+
+        <p>
+          I worked as a Business Outreach Ambassador for the BARA reusable
+          container pilot. I visited Seattle businesses to introduce the
+          program, answer questions, and share program materials.
+        </p>
+
+        <p>
+          I planned outreach routes and recorded each visit in a shared
+          spreadsheet. I tracked business interest, contact information,
+          and next steps so the team could follow up with participating
+          businesses.
+        </p>
+
+        <p>
+          This experience helped me develop communication, organization,
+          data entry, and business outreach skills. It also gave me
+          experience using spreadsheets to keep track of information
+          and support a team project.
+        </p>
+
+        <div class="skills-list">
+          <span class="skill">Business Outreach</span>
+          <span class="skill">Excel / Spreadsheets</span>
+          <span class="skill">Data Tracking</span>
+          <span class="skill">Communication</span>
+          <span class="skill">Teamwork</span>
+        </div>
+
+      </article>
+
+    </section>
+
+
+
+    <!-- Certifications -->
+    <section id="certifications" class="portfolio-section">
+
+      <h2 class="section-title">
+        Certifications &amp; Professional Development
+      </h2>
+
+      <article class="portfolio-card">
+
+        <h3>
+          AWS Certified Solutions Architect – Associate
+        </h3>
+
+        <p class="project-meta">
+          Amazon Web Services (AWS) · Exam SAA-C03
+        </p>
+
+        <span class="status">
+          In Progress
+        </span>
+
+        <p>
+          I am preparing for the AWS Certified Solutions Architect –
+          Associate certification. My preparation includes learning
+          how to design cloud architectures and understanding the
+          AWS services used to build reliable and secure applications.
+        </p>
+
+        <p>
+          I am reviewing topics such as cloud infrastructure, identity
+          and access management, storage, networking, reliability,
+          and cost optimization. My goal is to improve my understanding
+          of cloud computing and learn how to make architectural
+          decisions based on different technical requirements.
+        </p>
+
+        <p>
+          I have not earned this certification yet. The certification
+          exam is still a professional development goal.
+        </p>
+
+        <div class="skills-list">
+          <span class="skill">Amazon Web Services</span>
+          <span class="skill">Cloud Computing</span>
+          <span class="skill">Cloud Architecture</span>
+          <span class="skill">Security</span>
+          <span class="skill">Cost Optimization</span>
+        </div>
+
+        <p class="mt-4">
+          Official certification information:
+          <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+             target="_blank"
+             rel="noopener noreferrer">
+            AWS Certified Solutions Architect – Associate
+          </a>
+        </p>
+
+      </article>
+
+    </section>
+
+
+
+    <!-- Technical Skills -->
+    <section id="skills" class="portfolio-section">
+
+      <h2 class="section-title">
+        Technical Skills
+      </h2>
+
+      <div class="portfolio-card">
+
+        <h3>Tools and Technologies</h3>
+
+        <div class="skills-list">
+
+          <span class="skill">SQL</span>
+          <span class="skill">Python</span>
+          <span class="skill">PostgreSQL</span>
+          <span class="skill">Excel</span>
+          <span class="skill">Tableau</span>
+          <span class="skill">Power BI</span>
+          <span class="skill">R</span>
+          <span class="skill">TypeScript</span>
+          <span class="skill">Next.js</span>
+          <span class="skill">GitHub</span>
+          <span class="skill">AWS</span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- Contact -->
+    <section id="contact" class="portfolio-section">
+
+      <h2 class="section-title">
+        Contact
+      </h2>
+
+      <div class="portfolio-card">
+
+        <p>
+          Thank you for taking the time to review my portfolio.
+          I am continuing to develop my skills through coursework,
+          projects, and professional experience.
+        </p>
+
+        <p class="mb-2">
+          <strong>LinkedIn:</strong>
+          <a href="https://www.linkedin.com/in/dan-kalenga-406609339/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Dan Kalenga
+          </a>
+        </p>
+
+        <p class="mb-0">
+          <strong>GitHub:</strong>
+          <a href="https://github.com/dan2353"
+             target="_blank"
+             rel="noopener noreferrer">
+            github.com/dan2353
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
   </main>
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 portfolio-footer">
+
+    <p class="mb-1">
+      Dan Kalenga
+    </p>
+
+    <small>
+      Information Systems Student | Seattle Pacific University
+    </small>
+
+    <p class="mt-2 mb-0">
+      <small>© 2026 Dan Kalenga</small>
+    </p>
+
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
